@@ -9,8 +9,8 @@
     --accent: #ffffff;
     --gold: #D4AF37; /* Lüks Altın Aksan */
     --gold-dark: #b8860b;
-    --whatsapp-green: #25D366;
-    --whatsapp-green-dark: #1da851;
+    --whatsapp-green: #39FF14;
+    --whatsapp-green-dark: #32e612;
     --border-color: #333333;
     
     --bezier: cubic-bezier(0.16, 1, 0.3, 1);
@@ -708,4 +708,101 @@ button {
 .reveal-on-scroll.is-visible {
     opacity: 1;
     transform: translateY(0);
+}
+
+/* NEW CLASSES ADDED */
+.btn-hero {
+    display: inline-flex;
+    align-items: center;
+    border-radius: 2rem;
+    padding: 1rem 2.5rem;
+}
+
+.why-us-title {
+    font-family: 'Bodoni Moda', serif;
+    font-style: italic;
+    font-size: 2.25rem;
+    margin-bottom: 1.5rem;
+    color: var(--text-main);
+    text-align: center;
+}
+
+.why-us-title .gold-text {
+    background: linear-gradient(to right, #D4AF37, #F3E5AB, #D4AF37);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: inline-block;
+}
+
+.custom-title {
+    font-family: 'Bodoni Moda', serif;
+    font-style: italic;
+}
+
+.card-icon {
+    margin-right: 0.5rem;
+    vertical-align: middle;
+}
+
+.gold-gradient-icon {
+    font-size: 2.5rem;
+    background: linear-gradient(to right, #D4AF37, #F3E5AB, #D4AF37);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 1rem;
+    display: inline-block;
+}
+
+.testimonials-dots {
+    display: flex;
+    justify-content: center;
+    gap: 0.75rem;
+    margin-top: 1.5rem;
+}
+
+.testimonials-dots .dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: var(--border-color);
+    transition: background-color var(--transition-speed);
+}
+
+.testimonials-dots .dot.active {
+    background-color: var(--gold);
+}
+
+.btn-whatsapp {
+    color: #111; /* Changed to dark text for neon green contrast */
+}
+
+/* Mobile Adjustments overrides */
+@media (max-width: 768px) {
+    .section {
+        padding: 2.5rem 0; /* Reduced spacing */
+    }
+    .section-header {
+        margin-bottom: 2rem;
+    }
+    .hero-title {
+        font-size: 3.5rem; /* Still keeps it decently large but scaled somewhat */
+    }
+    .section-title {
+        font-size: 1.75rem;
+    }
+    .why-us-title {
+        font-size: 1.5rem;
+    }
+    .about-desc, .review, .hero-subtitle, .appointment-desc, .clean-form label {
+        font-size: 0.95rem;
+    }
+    .card-content h3 {
+        font-size: 1.25rem;
+    }
+    .btn-modern, .btn-whatsapp {
+        font-size: 1rem;
+    }
+    .hero-container {
+        padding-top: 2rem;
+    }
 }

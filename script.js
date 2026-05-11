@@ -55,6 +55,49 @@ Müsaitlik durumunuzu onaylamak için dönüş yaparsanız sevinirim. İyi çal�
         });
     }
 
+    // 3. Testimonial Scroll Dots
+    const testimonialsWrapper = document.querySelector('.testimonials-wrapper');
+    const dots = document.querySelectorAll('.testimonials-dots .dot');
+
+    if (testimonialsWrapper && dots.length > 0) {
+        testimonialsWrapper.addEventListener('scroll', () => {
+            const scrollLeft = testimonialsWrapper.scrollLeft;
+            // Get the width of one testimonial box
+            const firstCard = testimonialsWrapper.querySelector('.testimonial-box');
+            if (!firstCard) return;
+            
+            const cardWidth = firstCard.offsetWidth + 24; // approx including gap
+            
+            // Calculate active index
+            let activeIndex = Math.round(scrollLeft / cardWidth);
+            
+            if (activeIndex < 0) activeIndex = 0;
+            if (activeIndex >= dots.length) activeIndex = dots.length - 1;
+
+            dots.forEach((dot, index) => {
+                if (index === activeIndex) {
+                    dot.classList.add('active');
+                } else {
+                    dot.classList.remove('active');
+                }
+            });
+        });
+        
+        // Click dots to scroll
+        dots.forEach((dot, index) => {
+            dot.addEventListener('click', () => {
+                const firstCard = testimonialsWrapper.querySelector('.testimonial-box');
+                if (!firstCard) return;
+                const cardWidth = firstCard.offsetWidth + 24;
+                
+                testimonialsWrapper.scrollTo({
+                    left: index * cardWidth,
+                    behavior: 'smooth'
+                });
+            });
+        });
+    }
+
 });
 
 // 3. Modal Kontrolleri (Global)

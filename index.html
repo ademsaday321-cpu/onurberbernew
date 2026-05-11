@@ -9,7 +9,7 @@
     <!-- Google Fonts: Outfit (Modern Başlıklar) ve Inter (Okunaklı Metinler) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,500;1,6..96,700&family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
     
     <!-- Phosphor Icons -->
     <script src="https://unpkg.com/@phosphor-icons/web"></script>
@@ -42,9 +42,9 @@
                     Konya Ereğli'de tarzınızı yansıtan profesyonel saç ve sakal kesimi. İhtiyacınız olan o net ve şık görünüm için buradayız.
                 </p>
                 <div class="hero-actions">
-                    <a href="#randevu" class="btn-modern btn-gold">
-                        Randevu Oluştur
-                        <i class="ph ph-arrow-right"></i>
+                    <a href="#randevu" class="btn-modern btn-gold btn-hero">
+                        <i class="ph-fill ph-whatsapp-logo" style="font-size: 1.5rem; margin-right: 0.25rem;"></i>
+                        Online Randevu Al
                     </a>
                 </div>
             </div>
@@ -54,6 +54,9 @@
     <!-- Hakkımızda / Neden Biz (Split Layout) -->
     <section class="section about-section">
         <div class="container">
+            <div class="section-header reveal-on-scroll">
+                <h3 class="why-us-title"><span>Neden Ereğli'nin</span> <span class="gold-text">en iyi kuaförüyüz?</span></h3>
+            </div>
             <div class="about-grid reveal-on-scroll">
                 <div class="about-image-wrapper">
                     <img src="assets/sac_kesimi.png" alt="Berber Saç Kesimi" class="about-image">
@@ -89,7 +92,7 @@
     <section id="hizmetler" class="section services-section">
         <div class="container">
             <div class="section-header reveal-on-scroll">
-                <h2 class="section-title text-center">Neler Yapıyoruz?</h2>
+                <h2 class="section-title text-center custom-title">Profesyonel Dokunuş, Kusursuz Sonuç</h2>
             </div>
             
             <div class="services-grid reveal-on-scroll">
@@ -97,7 +100,7 @@
                 <div class="service-card" onclick="openModal('modal-sac-kesimi')">
                     <img src="assets/sac_kesimi.png" alt="Saç Kesimi">
                     <div class="card-content">
-                        <h3>Saç Kesimi</h3>
+                        <h3><i class="ph-fill ph-scissors card-icon"></i> Saç Kesimi</h3>
                         <p>Modern ve klasik kesimler</p>
                     </div>
                 </div>
@@ -105,7 +108,7 @@
                 <div class="service-card" onclick="openModal('modal-sakal-trasi')">
                     <img src="assets/sakal_trasi.png" alt="Sakal Traşı">
                     <div class="card-content">
-                        <h3>Sakal Traşı</h3>
+                        <h3><i class="ph-fill ph-knife card-icon"></i> Sakal Traşı</h3>
                         <p>Ustura ve makine ile net hatlar</p>
                     </div>
                 </div>
@@ -113,7 +116,7 @@
                 <div class="service-card" onclick="openModal('modal-yuz-bakimi')">
                     <img src="assets/yuz_bakimi.png" alt="Yüz Bakımı">
                     <div class="card-content">
-                        <h3>Yüz ve Saç Bakımı</h3>
+                        <h3><i class="ph-fill ph-sparkle card-icon"></i> Yüz ve Saç Bakımı</h3>
                         <p>Siyah nokta, maske ve terapi</p>
                     </div>
                 </div>
@@ -121,7 +124,7 @@
                 <div class="service-card" onclick="openModal('modal-sac-sekillendirme')">
                     <img src="assets/sac_sekil.png" alt="Saç Şekillendirme">
                     <div class="card-content">
-                        <h3>Saç Şekillendirme</h3>
+                        <h3><i class="ph-fill ph-wind card-icon"></i> Saç Şekillendirme</h3>
                         <p>Özel günler için kalıcı fön</p>
                     </div>
                 </div>
@@ -139,28 +142,39 @@
             
             <div class="testimonials-wrapper">
                 <div class="testimonial-box">
+                    <i class="ph-fill ph-quotes gold-gradient-icon"></i>
                     <div class="stars">
                         <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
                     </div>
-                    <p class="review">"İstanbul'dan internette bulup geldim. Aşırı memnun kaldım. Güleryüzlü esnaf, güvenle saçınızı sakalınızı emanet edebilirsiniz. Cilt bakımı da ayrı iyiydi."</p>
+                    <p class="review">İstanbul'dan internette bulup geldim. Aşırı memnun kaldım. Güleryüzlü esnaf, güvenle saçınızı sakalınızı emanet edebilirsiniz. Cilt bakımı da ayrı iyiydi.</p>
                     <span class="customer-name">Sami Aydoğdu</span>
                 </div>
 
                 <div class="testimonial-box">
+                    <i class="ph-fill ph-quotes gold-gradient-icon"></i>
                     <div class="stars">
                         <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
                     </div>
-                    <p class="review">"Ereğli’de uzun zamandır istediğim şekilde kesim yapan kuaför bulmakta zorlanıyordum. O günden sonra sürekli giderim. Kesinlikle tavsiye ederim."</p>
+                    <p class="review">Ereğli’de uzun zamandır istediğim şekilde kesim yapan kuaför bulmakta zorlanıyordum. O günden sonra sürekli giderim. Kesinlikle tavsiye ederim.</p>
                     <span class="customer-name">Hasan Ali Zoba</span>
                 </div>
 
                 <div class="testimonial-box">
+                    <i class="ph-fill ph-quotes gold-gradient-icon"></i>
                     <div class="stars">
                         <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
                     </div>
-                    <p class="review">"Ereğli’de uzun zaman sonra gönül rahatlığı ile traş olduğum yer. Hem hijyenik hem samimi bir dükkan. Gönül rahatlığıyla gidebilirsiniz."</p>
+                    <p class="review">Ereğli’de uzun zaman sonra gönül rahatlığı ile traş olduğum yer. Hem hijyenik hem samimi bir dükkan. Gönül rahatlığıyla gidebilirsiniz.</p>
                     <span class="customer-name">Berat Yıldırım</span>
                 </div>
+            </div>
+            
+            <!-- Horizontal scroll dots for mobile -->
+            <div class="testimonials-dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
             </div>
         </div>
     </section>
@@ -230,14 +244,42 @@
                             </div>
                             <div class="form-group">
                                 <label for="saat">Saat</label>
-                                <input type="time" id="saat" required>
+                                <div class="select-wrapper">
+                                    <select id="saat" required>
+                                        <option value="" disabled selected>Seçiniz...</option>
+                                        <option value="09:30">09:30</option>
+                                        <option value="10:00">10:00</option>
+                                        <option value="10:30">10:30</option>
+                                        <option value="11:00">11:00</option>
+                                        <option value="11:30">11:30</option>
+                                        <option value="12:00">12:00</option>
+                                        <option value="12:30">12:30</option>
+                                        <option value="13:00">13:00</option>
+                                        <option value="13:30">13:30</option>
+                                        <option value="14:00">14:00</option>
+                                        <option value="14:30">14:30</option>
+                                        <option value="15:00">15:00</option>
+                                        <option value="15:30">15:30</option>
+                                        <option value="16:00">16:00</option>
+                                        <option value="16:30">16:30</option>
+                                        <option value="17:00">17:00</option>
+                                        <option value="17:30">17:30</option>
+                                        <option value="18:00">18:00</option>
+                                        <option value="18:30">18:30</option>
+                                        <option value="19:00">19:00</option>
+                                        <option value="19:30">19:30</option>
+                                        <option value="20:00">20:00</option>
+                                        <option value="20:30">20:30</option>
+                                    </select>
+                                    <i class="ph ph-caret-down"></i>
+                                </div>
                             </div>
                         </div>
                         
                         <!-- WhatsApp Button -->
                         <button type="submit" class="btn-whatsapp">
-                            <i class="ph-fill ph-whatsapp-logo"></i>
-                            WhatsApp ile Gönder
+                            <i class="ph-fill ph-whatsapp-logo" style="font-size: 1.75rem;"></i>
+                            WhatsApp ile Randevu Al
                         </button>
                         <p class="form-disclaimer">
                             <i class="ph ph-info"></i> Buraya tıkladığınızda hazır bir mesajla WhatsApp uygulamasına yönlendirileceksiniz.
